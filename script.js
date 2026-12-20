@@ -30,6 +30,14 @@
   if (accepter) { accepter.addEventListener("click", function () { enregistrerChoix("accepte"); }); }
   if (refuser) { refuser.addEventListener("click", function () { enregistrerChoix("refuse"); }); }
 
+  // Retour envoyé via le formulaire "Vos retours" : on affiche le merci.
+  var messageRetours = document.getElementById("message-retours");
+  if (messageRetours && window.location.search.indexOf("envoye=1") !== -1) {
+    messageRetours.classList.add("visible");
+    messageRetours.setAttribute("tabindex", "-1");
+    messageRetours.focus();
+  }
+
   // Formulaire de contact : pas de backend pour l'instant.
   // On affiche un message clair et on propose les moyens de contact en attente.
   var formulaire = document.getElementById("formulaire-contact");

@@ -40,19 +40,57 @@
 
     <section class="conteneur" aria-labelledby="titre-retours">
       <h2 id="titre-retours">Laisser un retour sur le site</h2>
-      <p>Cliquez sur le bouton ci-dessous, puis écrivez : la page concernée, ce qu'il faut changer, et le texte exact si vous l'avez. Pas besoin d'être collaborateur du site pour laisser un retour : un compte GitHub gratuit suffit.</p>
-      <p><a class="bouton" href="https://github.com/RemiJolivalt/coup-de-feu-conseil/issues/new?title=Retour+sur+le+site&amp;body=Page+concern%C3%A9e+%3A+%0A%0ACe+qu%27il+faut+changer+%3A+%0A%0ATexte+propos%C3%A9+%28si+vous+l%27avez%29+%3A+">Laisser un retour sur le site</a></p>
+      <p>Remplissez ce formulaire, sans compte ni inscription : votre retour est lu et appliqué directement sur le site. N'importe qui peut proposer une modification.</p>
+      <form id="formulaire-retours" action="https://formsubmit.co/remi.jolivalt@gmail.com" method="post">
+        <input type="hidden" name="_subject" value="Retour site Coup de Feu Conseil">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://remijolivalt.github.io/coup-de-feu-conseil/retours.html?envoye=1">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="champ">
+          <label for="retour-nom">Votre prénom</label>
+          <input type="text" id="retour-nom" name="nom" autocomplete="given-name" required>
+        </div>
+        <div class="champ">
+          <label for="retour-page">Page concernée</label>
+          <select id="retour-page" name="page">
+            <option value="Accueil">Accueil</option>
+            <option value="Vous êtes en difficulté ?">Vous êtes en difficulté ?</option>
+            <option value="Nos accompagnements">Nos accompagnements</option>
+            <option value="Notre méthode">Notre méthode</option>
+            <option value="Qui sommes-nous">Qui sommes-nous</option>
+            <option value="Témoignages">Témoignages</option>
+            <option value="Contact">Contact</option>
+            <option value="Tout le site">Tout le site</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label for="retour-changement">Ce qu'il faut changer</label>
+          <textarea id="retour-changement" name="changement" rows="3" required></textarea>
+        </div>
+        <div class="champ">
+          <label for="retour-texte">Texte proposé (si vous l'avez)</label>
+          <textarea id="retour-texte" name="texte_propose" rows="3"></textarea>
+        </div>
+        <p><button class="bouton" type="submit">Envoyer mon retour</button></p>
+      </form>
+
+      <div class="message-formulaire" id="message-retours" role="status">
+        <p><strong>Merci, votre retour a bien été envoyé.</strong></p>
+        <p>Il est lu et appliqué directement sur le site, qui est republié automatiquement.</p>
+      </div>
+
       <h2>Comment ça marche</h2>
       <ol class="liste-simple">
-        <li>Vous cliquez sur le bouton et vous vous connectez avec un compte GitHub (gratuit).</li>
-        <li>Vous décrivez le changement à faire, page par page.</li>
-        <li>Votre retour est lu et le site est mis à jour. Chaque mise à jour est republiée automatiquement.</li>
+        <li>Vous remplissez le formulaire ci-dessus : la page, ce qu'il faut changer, le texte exact si vous l'avez.</li>
+        <li>Votre retour est lu et la correction est appliquée sur le site, sans validation intermédiaire.</li>
+        <li>Le site est republié automatiquement après chaque correction.</li>
       </ol>
       <div class="a-completer">
         <p><strong>Bon à savoir :</strong></p>
         <ul class="liste-simple">
-          <li>Les retours déposés ici sont visibles publiquement, comme le site : n'y mettez pas d'informations confidentielles (téléphone personnel, SIRET).</li>
-          <li>Pour les éléments confidentiels — téléphone, e-mail, SIRET — envoyez-les directement à Rémi.</li>
+          <li>Aucun compte n'est nécessaire pour laisser un retour.</li>
+          <li>Pour les éléments confidentiels — téléphone, e-mail, SIRET — envoyez-les directement à Rémi, pas dans ce formulaire.</li>
           <li>Vous pouvez aussi envoyer vos retours à Rémi sur WhatsApp, il les transmettra.</li>
         </ul>
       </div>
