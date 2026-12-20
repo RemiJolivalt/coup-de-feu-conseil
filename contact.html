@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Coup de Feu Conseil</title>
+  <meta name="description" content="Réservez votre appel offert de 30 minutes : nom, restaurant, ville, téléphone, et en deux mots ce qui ne va pas. Réponse confidentielle.">
+  <meta name="keywords" content="contact consultant restauration, appel offert restaurant en difficulté, audit restaurant Yvelines">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="barre-haute conteneur">
+      <a class="logo" href="index.html">Coup de Feu Conseil<small>Des restaurateurs aident des restaurateurs</small></a>
+      <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="nav-principale">Menu</button>
+    </div>
+    <nav class="nav-principale conteneur" id="nav-principale" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="difficulte.html">Vous êtes en difficulté ?</a></li>
+        <li><a href="accompagnements.html">Nos accompagnements</a></li>
+        <li><a href="methode.html">Notre méthode</a></li>
+        <li><a href="qui-sommes-nous.html">Qui sommes-nous</a></li>
+        <li><a href="temoignages.html">Témoignages</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <div class="conteneur">
+        <p class="sur-titre">Contact</p>
+        <h1>Parlons de votre restaurant</h1>
+        <p>30 minutes, offertes et confidentielles, par téléphone ou en visio. On vous dira franchement si on peut vous aider.</p>
+      </div>
+    </section>
+
+    <section class="conteneur" aria-labelledby="titre-formulaire">
+      <h2 id="titre-formulaire">Réserver mon appel offert</h2>
+      <form id="formulaire-contact" action="#" method="post">
+        <div class="champ">
+          <label for="nom">Votre nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
+        </div>
+        <div class="champ">
+          <label for="restaurant">Votre restaurant</label>
+          <input type="text" id="restaurant" name="restaurant" autocomplete="organization" required>
+        </div>
+        <div class="champ">
+          <label for="ville">Ville</label>
+          <input type="text" id="ville" name="ville" autocomplete="address-level2" required>
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel" required>
+        </div>
+        <div class="champ">
+          <label for="probleme">En deux mots, ce qui ne va pas</label>
+          <textarea id="probleme" name="probleme" rows="3" required></textarea>
+        </div>
+        <p><button class="bouton" type="submit">Envoyer ma demande d'appel offert</button></p>
+      </form>
+
+      <div class="message-formulaire" id="message-formulaire" role="status">
+        <p><strong>Merci — votre message n'a pas encore été envoyé.</strong></p>
+        <p>Le formulaire n'est pas encore relié à une adresse e-mail ni à un outil de prise de rendez-vous. Pour que vos demandes arrivent bien à Luc et Jérôme, il reste à connecter l'e-mail de contact et l'outil de rendez-vous (Calendly / Cal.com).</p>
+        <p>En attendant, utilisez le bouton d'appel ou WhatsApp ci-dessous — dès que les coordonnées seront complétées.</p>
+      </div>
+
+      <div class="a-completer">
+        <p><strong>À compléter :</strong></p>
+        <ul class="liste-simple">
+          <li>Téléphone : <strong>à compléter</strong> (bouton d'appel direct à brancher ici).</li>
+          <li>WhatsApp : <strong>à compléter</strong> (lien WhatsApp à brancher ici).</li>
+          <li>E-mail : <strong>à compléter</strong> (adresse dédiée à brancher au formulaire).</li>
+          <li>Prise de rendez-vous en ligne : <strong>à compléter</strong> (lien Calendly / Cal.com à brancher ici).</li>
+        </ul>
+      </div>
+
+      <h2>Ce qu'il se passe ensuite</h2>
+      <ol class="liste-simple">
+        <li>On vous rappelle pour convenir du créneau de 30 minutes.</li>
+        <li>On écoute votre situation, sans jugement.</li>
+        <li>On vous dit franchement si on peut vous aider — et par quoi commencer.</li>
+      </ol>
+      <p>Vos données servent uniquement à vous recontacter. Voir la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <nav aria-label="Liens du pied de page">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="accompagnements.html">Nos accompagnements</a></li>
+          <li><a href="methode.html">Notre méthode</a></li>
+          <li><a href="qui-sommes-nous.html">Qui sommes-nous</a></li>
+          <li><a href="temoignages.html">Témoignages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+        </ul>
+      </nav>
+      <p><strong>Coup de Feu Conseil</strong> — Des restaurateurs aident des restaurateurs.</p>
+      <p>À compléter : téléphone, e-mail, zone d'intervention et SIRET.</p>
+      <p class="note-provisoire">Nom provisoire, à valider par Luc et Jérôme. « Coup de Feu Conseil » n'est pas le nom définitif de l'activité.</p>
+    </div>
+  </footer>
+
+  <div class="barre-fixe" role="region" aria-label="Appel offert">
+    <p>Appel offert — 30 min</p>
+    <a class="bouton" href="contact.html">Réserver</a>
+  </div>
+
+  <div class="bandeau-cookies" id="bandeau-cookies" role="region" aria-label="Bandeau cookies">
+    <p>Ce site utilise uniquement des cookies nécessaires à son fonctionnement. <a href="cookies.html">En savoir plus</a></p>
+    <div class="actions">
+      <button class="bouton-petit" type="button" id="cookies-accepter">Accepter</button>
+      <button class="bouton-petit fantome" type="button" id="cookies-refuser">Refuser</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
