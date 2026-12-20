@@ -259,6 +259,59 @@ form { display: grid; gap: 1rem; max-width: 560px; }
   .bandeau-cookies { bottom: 1rem; max-width: 560px; left: auto; }
   main { padding-bottom: 2rem; }
 }
+/* --- Hero photo (accueil) --- */
+.hero-photo {
+  background:
+    linear-gradient(rgba(20, 42, 29, .78), rgba(20, 42, 29, .86)),
+    url("images/la-tonnelle-terrasse-soir.jpg") center 62% / cover no-repeat;
+  padding: 3rem 0 3.4rem;
+}
+.hero-photo h1 { text-shadow: 0 2px 14px rgba(0, 0, 0, .45); }
+.badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.badges li {
+  background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .65);
+  color: #fff; font-weight: 700; font-size: .92rem;
+  border-radius: 999px; padding: .35rem .85rem;
+}
+
+/* --- Chiffres clés --- */
+.chiffres {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;
+  margin: -1.2rem 0 0; position: relative; z-index: 2;
+}
+.chiffre {
+  background: var(--creme-2); border: 1px solid var(--bordure);
+  border-radius: var(--radius); box-shadow: var(--ombre);
+  padding: 1rem .8rem; text-align: center;
+}
+.chiffre strong { display: block; font-size: 1.9rem; line-height: 1.1; color: var(--terracotta-fonce); }
+.chiffre span { font-size: .92rem; color: var(--texte-doux); font-weight: 600; }
+
+/* --- Bandeaux et galerie photos --- */
+.photo-bandeau { margin: 1.5rem 0; }
+.photo-bandeau figure, .galerie figure { margin: 0; }
+.photo-bandeau img, .galerie img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  object-fit: cover; border-radius: var(--radius); box-shadow: var(--ombre);
+}
+.photo-bandeau figcaption, .galerie figcaption {
+  font-size: .92rem; color: var(--texte-doux); margin-top: .5rem;
+}
+.galerie { display: grid; gap: 1rem; margin-top: 1.2rem; }
+
+/* --- Accroche marketing --- */
+.accroche {
+  background: var(--creme-2); border-left: 6px solid var(--terracotta);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 1rem 1.2rem; font-size: 1.18rem; box-shadow: var(--ombre);
+}
+.accroche strong { color: var(--terracotta-fonce); }
+
+@media (min-width: 720px) {
+  .chiffres { grid-template-columns: repeat(4, 1fr); }
+  .galerie { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (min-width: 1020px) {
   .grille.quatre { grid-template-columns: repeat(4, 1fr); }
 }

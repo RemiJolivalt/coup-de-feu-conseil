@@ -5,10 +5,34 @@ pas le nom définitif de l'activité : il est indiqué comme tel en bas de chaqu
 page. Les autres pistes du brief : Reprise en Main, Le Passe, Plan de Table.
 
 Site statique en français, construit à partir du brief « Accompagnement des
-restaurateurs » (13 décembre 2026). Aucune photo de banque d'images : motifs
-CSS/SVG sobres et portraits en initiales en attendant les vraies photos.
+restaurateurs » (13 décembre 2026). Photos réelles de La Tonnelle en local
+(dossier `images/`, voir ci-dessous) ; les portraits de Luc et Jérôme restent
+en initiales (LJ / JF) en attendant leurs vraies photos — aucun portrait
+trouvé en ligne n'a pu être vérifié comme étant le leur.
 Aucun texte inventé : ni SIRET, ni téléphone, ni e-mail, ni adresse, ni lien
 de réservation réel, ni témoignage, ni nom de maison gastronomique.
+
+## Photos (`images/`)
+
+- `la-tonnelle-salle.jpg` — la salle de La Tonnelle à Maurepas (poutres en bois,
+  tables dressées). Source : site officiel restaurant-latonnelle.fr
+  (`wp-content/uploads/2023/10/20230829_091554-3-1024x612.jpg`, photo du
+  29/08/2023). Utilisée : accueil (section Qui sommes-nous), Qui sommes-nous
+  (galerie), Difficulté, Méthode.
+- `la-tonnelle-terrasse-soir.jpg` — la terrasse de La Tonnelle le soir, après
+  sa transformation de 2023 (guirlandes lumineuses). Source : diso-design.com,
+  projet « Transformation du restaurant La Tonnelle à Maurepas »
+  (`wp-content/uploads/2023/04/photo-terrasse-2.jpg`). Utilisée : accueil
+  (hero en bandeau + bandeau avant l'appel à l'action), Qui sommes-nous
+  (galerie), Accompagnements, Contact.
+- Portraits de Luc Jolivalt et Jérôme Finot : **non trouvés en ligne de façon
+  vérifiable** (voir « À compléter »). LinkedIn de Luc bloqué par un captcha ;
+  l'image du post Baresto de juillet 2025 est un bandeau logo, pas un portrait ;
+  les recherches d'images renvoient d'autres personnes ou d'autres chefs.
+  La photo de terrasse de defovisit.com n'a pas pu être récupérée (403,
+  protection anti-hotlink) — non utilisée.
+- Aucune photo de banque d'images, aucun hotlink : toutes les images du site
+  sont hébergées localement dans `images/`.
 
 ## Pages
 
@@ -44,7 +68,7 @@ de réservation réel, ni témoignage, ni nom de maison gastronomique.
 - [ ] Lien WhatsApp
 - [ ] Zone d'intervention (Yvelines, Île-de-France, France en visio — à trancher)
 - [ ] Règle pour les frais de déplacement (ex. inclus jusqu'à 50 km de Maurepas — à valider)
-- [ ] Photos de Luc et Jérôme en situation (salle / cuisine) + photos de cuisine et de salle
+- [ ] Photos de Luc et Jérôme en situation (salle / cuisine) — portraits non trouvés en ligne, à demander directement à Luc et Jérôme (les photos de salle et de terrasse de La Tonnelle sont en place, voir « Photos » ci-dessus)
 - [ ] Bio détaillée de Jérôme et noms des maisons où il a travaillé (s'il est d'accord pour les citer)
 - [ ] Phrases personnelles de Luc et Jérôme sur « pourquoi on fait ça »
 - [ ] 2 ou 3 situations difficiles déjà redressées (sans nommer les établissements)
