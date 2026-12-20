@@ -171,6 +171,7 @@ section { margin-bottom: 2rem; }
   font-size: 2.2rem; font-weight: 800; margin-bottom: .8rem;
 }
 .portrait.jf { background: var(--terracotta); }
+img.portrait { object-fit: cover; }
 blockquote {
   margin: 1rem 0 0; padding: .8rem 1rem; border-left: 4px solid var(--terracotta);
   background: var(--creme); font-style: italic; border-radius: 0 10px 10px 0;
