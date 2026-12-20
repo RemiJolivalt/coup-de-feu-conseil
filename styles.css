@@ -316,3 +316,27 @@ form { display: grid; gap: 1rem; max-width: 560px; }
 @media (min-width: 1020px) {
   .grille.quatre { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* --- Accueil en beige (retour du 20 décembre 2026 : « pas vert mais beige ») ---
+   Palette limitée à la page d'accueil : le vert profond devient un brun
+   chaud tiré du beige, le vert clair un beige clair. Le hero garde sa photo
+   mais avec un voile beige et un texte sombre pour rester lisible. */
+body.accueil {
+  --vert: #6b543a;
+  --vert-fonce: #4a3a26;
+  --vert-clair: #efe6d0;
+}
+body.accueil .hero-photo {
+  background:
+    linear-gradient(rgba(240, 230, 205, .82), rgba(240, 230, 205, .92)),
+    url("images/la-tonnelle-terrasse-soir.jpg") center 62% / cover no-repeat;
+}
+body.accueil .hero-photo h1 { color: var(--texte); text-shadow: none; }
+body.accueil .hero-photo p { color: var(--texte-doux); }
+body.accueil .hero-photo .sur-titre { color: var(--terracotta-fonce); }
+body.accueil .badges li {
+  background: rgba(255, 255, 255, .55); border-color: rgba(74, 58, 38, .55);
+  color: var(--texte);
+}
+body.accueil .bouton.secondaire { color: var(--texte); border-color: var(--texte); }
+body.accueil .bouton.secondaire:hover { background: rgba(74, 58, 38, .1); color: var(--texte); }
