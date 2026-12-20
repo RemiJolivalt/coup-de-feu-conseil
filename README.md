@@ -24,6 +24,12 @@ de réservation réel, ni témoignage, ni nom de maison gastronomique.
   projet « Transformation du restaurant La Tonnelle à Maurepas »
   (`wp-content/uploads/2023/04/photo-terrasse-2.jpg`). Utilisée : accueil
   (hero en bandeau + bandeau avant l'appel à l'action), Qui sommes-nous
+- `luc-jolivalt.jpg` — portrait de Luc Jolivalt (chemise bleue, dans son
+  restaurant). Source : brief PDF de Luc Jolivalt, page 3 (image extraite du
+  PDF le 20/12/2026). Utilisée : accueil (Qui sommes-nous), Qui sommes-nous.
+- `jerome-finot.jpg` — portrait de Jérôme Finot (photo informelle). Source :
+  brief PDF de Luc Jolivalt, page 4 (image extraite du PDF le 20/12/2026).
+  Utilisée : accueil (Qui sommes-nous), Qui sommes-nous.
   (galerie), Accompagnements, Contact.
 - Portraits de Luc Jolivalt et Jérôme Finot : **non trouvés en ligne de façon
   vérifiable** (voir « À compléter »). LinkedIn de Luc bloqué par un captcha ;
@@ -68,7 +74,7 @@ de réservation réel, ni témoignage, ni nom de maison gastronomique.
 - [ ] Lien WhatsApp
 - [ ] Zone d'intervention (Yvelines, Île-de-France, France en visio — à trancher)
 - [ ] Règle pour les frais de déplacement (ex. inclus jusqu'à 50 km de Maurepas — à valider)
-- [ ] Photos de Luc et Jérôme en situation (salle / cuisine) — portraits non trouvés en ligne, à demander directement à Luc et Jérôme (les photos de salle et de terrasse de La Tonnelle sont en place, voir « Photos » ci-dessus)
+- [x] Portraits de Luc et Jérôme — extraits du brief PDF (pages 3 et 4), en place sur Accueil et Qui sommes-nous. Reste éventuellement à remplacer la photo informelle de Jérôme par une photo de lui en cuisine, en veste, si Luc et Jérôme en fournissent une.
 - [ ] Bio détaillée de Jérôme et noms des maisons où il a travaillé (s'il est d'accord pour les citer)
 - [ ] Phrases personnelles de Luc et Jérôme sur « pourquoi on fait ça »
 - [ ] 2 ou 3 situations difficiles déjà redressées (sans nommer les établissements)
