@@ -1,22 +1,22 @@
 /* Coup de Feu Conseil — nom provisoire, à valider.
-   Design chaleureux et artisanal : vert profond, bois, crème, ardoise, terracotta.
+   Design chaleureux et artisanal : beige, brun chaud, bois, crème, terracotta.
    Mobile-first : le restaurateur consulte entre deux services. */
 :root {
-  --vert: #1f3d2b;
-  --vert-fonce: #142a1d;
-  --vert-clair: #e7ede6;
+  --brun: #6b543a;
+  --brun-fonce: #4a3a26;
+  --beige-clair: #efe6d0;
   --creme: #f7f1e5;
   --creme-2: #fffdf7;
   --bois: #8a6a4b;
-  --ardoise: #2e3a3a;
+  --pied-fond: #3d332a;
   --terracotta: #c25e3a;
   --terracotta-fonce: #a34a2c;
-  --texte: #26302a;
-  --texte-doux: #4c5a52;
+  --texte: #33291f;
+  --texte-doux: #5f5346;
   --bordure: #ddd2bd;
   --focus: #b3541e;
   --radius: 14px;
-  --ombre: 0 6px 24px rgba(20, 42, 29, .12);
+  --ombre: 0 6px 24px rgba(74, 58, 38, .12);
 }
 
 * { box-sizing: border-box; }
@@ -35,14 +35,14 @@ body {
 img, svg { max-width: 100%; }
 
 a { color: var(--terracotta-fonce); }
-a:hover { color: var(--vert); }
+a:hover { color: var(--brun); }
 a:focus-visible, button:focus-visible, input:focus-visible,
 select:focus-visible, textarea:focus-visible, summary:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 
-h1, h2, h3 { line-height: 1.2; color: var(--vert); }
+h1, h2, h3 { line-height: 1.2; color: var(--brun); }
 h1 { font-size: 2rem; margin: .2em 0 .4em; }
 h2 { font-size: 1.55rem; margin-top: 2.2rem; }
 h3 { font-size: 1.2rem; margin-top: 1.6rem; }
@@ -51,7 +51,7 @@ p { margin: .6em 0; }
 
 .skip-link {
   position: absolute; left: -9999px; top: 0;
-  background: var(--vert); color: #fff; padding: .6rem 1rem; z-index: 100;
+  background: var(--brun); color: #fff; padding: .6rem 1rem; z-index: 100;
 }
 .skip-link:focus { left: .5rem; top: .5rem; color: #fff; }
 
@@ -61,7 +61,7 @@ section { margin-bottom: 2rem; }
 
 /* --- En-tête --- */
 .entete {
-  background: var(--vert);
+  background: var(--brun);
   color: #fff;
   border-bottom: 4px solid var(--terracotta);
 }
@@ -90,12 +90,12 @@ section { margin-bottom: 2rem; }
 .hero {
   background:
     radial-gradient(circle at 85% 10%, rgba(194,94,58,.25), transparent 55%),
-    linear-gradient(160deg, var(--vert) 0%, var(--vert-fonce) 100%);
+    linear-gradient(160deg, var(--brun) 0%, var(--brun-fonce) 100%);
   color: #fff;
   padding: 2.4rem 0 2.8rem;
 }
 .hero h1 { color: #fff; font-size: 2.1rem; }
-.hero p { color: #eef2ea; max-width: 36em; }
+.hero p { color: #f7f1e5; max-width: 36em; }
 .hero .sur-titre {
   text-transform: uppercase; letter-spacing: .1em; font-size: .8rem;
   font-weight: 700; color: #f3d9c8; margin: 0 0 .5rem;
@@ -111,8 +111,8 @@ section { margin-bottom: 2rem; }
 .bouton:hover { background: var(--terracotta-fonce); color: #fff; border-color: var(--terracotta-fonce); }
 .bouton.secondaire { background: transparent; color: #fff; border-color: #fff; }
 .bouton.secondaire:hover { background: rgba(255,255,255,.14); color: #fff; }
-.bouton.clair { background: var(--vert); border-color: var(--vert); }
-.bouton.clair:hover { background: var(--vert-fonce); border-color: var(--vert-fonce); }
+.bouton.clair { background: var(--brun); border-color: var(--brun); }
+.bouton.clair:hover { background: var(--brun-fonce); border-color: var(--brun-fonce); }
 .bouton.plein { width: 100%; }
 
 /* --- Cartes --- */
@@ -123,11 +123,11 @@ section { margin-bottom: 2rem; }
 }
 .carte h3 { margin-top: 0; }
 .carte .prix {
-  font-size: 1.5rem; font-weight: 800; color: var(--vert); margin: .3rem 0;
+  font-size: 1.5rem; font-weight: 800; color: var(--brun); margin: .3rem 0;
 }
 .carte .prix small { font-size: .9rem; font-weight: 600; color: var(--texte-doux); }
 .etiquette {
-  display: inline-block; background: var(--vert-clair); color: var(--vert);
+  display: inline-block; background: var(--beige-clair); color: var(--brun);
   font-size: .82rem; font-weight: 700; padding: .2rem .6rem; border-radius: 999px;
 }
 .etiquette.offert { background: #f6ddd2; color: var(--terracotta-fonce); }
@@ -142,15 +142,15 @@ section { margin-bottom: 2rem; }
 .etapes li::before {
   content: counter(etape); position: absolute; left: .9rem; top: 1rem;
   width: 2rem; height: 2rem; border-radius: 50%;
-  background: var(--vert); color: #fff; font-weight: 800;
+  background: var(--brun); color: #fff; font-weight: 800;
   display: flex; align-items: center; justify-content: center;
 }
 .etapes h3 { margin: 0 0 .3rem; }
 
 /* --- Encadrés --- */
 .encadre {
-  background: var(--vert-clair); border: 1px solid #c8d6c5;
-  border-left: 6px solid var(--vert);
+  background: var(--beige-clair); border: 1px solid #ddd0b4;
+  border-left: 6px solid var(--brun);
   border-radius: var(--radius); padding: 1.1rem 1.3rem; margin: 1.5rem 0;
 }
 .encadre.terracotta { background: #f9ece5; border-color: #e8c4b2; border-left-color: var(--terracotta); }
@@ -159,14 +159,14 @@ section { margin-bottom: 2rem; }
   background: #fdf3d7; border: 1px dashed var(--bois); border-radius: 10px;
   padding: .8rem 1rem; font-size: .95rem; margin: 1rem 0;
 }
-.a-completer strong { color: var(--vert); }
+.a-completer strong { color: var(--brun); }
 
 /* --- Portraits en initiales --- */
 .fondateurs { display: grid; gap: 1rem; margin-top: 1.2rem; }
 .fondateur { background: var(--creme-2); border: 1px solid var(--bordure); border-radius: var(--radius); padding: 1.3rem; box-shadow: var(--ombre); }
 .portrait {
   width: 96px; height: 96px; border-radius: 50%;
-  background: var(--vert); color: #fff;
+  background: var(--brun); color: #fff;
   display: flex; align-items: center; justify-content: center;
   font-size: 2.2rem; font-weight: 800; margin-bottom: .8rem;
 }
@@ -186,7 +186,7 @@ details {
   background: var(--creme-2); border: 1px solid var(--bordure);
   border-radius: var(--radius); padding: .9rem 1.1rem; margin: .8rem 0;
 }
-summary { font-weight: 700; color: var(--vert); cursor: pointer; }
+summary { font-weight: 700; color: var(--brun); cursor: pointer; }
 
 /* --- Formulaire --- */
 form { display: grid; gap: 1rem; max-width: 560px; }
@@ -195,25 +195,25 @@ form { display: grid; gap: 1rem; max-width: 560px; }
   width: 100%; padding: .75rem .9rem; font: inherit;
   border: 2px solid var(--bordure); border-radius: 10px; background: #fff;
 }
-.champ input:focus, .champ textarea:focus { border-color: var(--vert); outline: 3px solid var(--focus); outline-offset: 1px; }
+.champ input:focus, .champ textarea:focus { border-color: var(--brun); outline: 3px solid var(--focus); outline-offset: 1px; }
 .message-formulaire {
-  display: none; background: var(--vert-clair); border: 1px solid var(--vert);
+  display: none; background: var(--beige-clair); border: 1px solid var(--brun);
   border-radius: var(--radius); padding: 1rem 1.2rem; margin-top: 1rem; max-width: 560px;
 }
 .message-formulaire.visible { display: block; }
 
 /* --- Pied de page --- */
 .pied {
-  background: var(--ardoise); color: #e8ece8; padding: 2rem 0 6.5rem; margin-top: 2rem;
+  background: var(--pied-fond); color: #f3ead9; padding: 2rem 0 6.5rem; margin-top: 2rem;
 }
 .pied a { color: #ffd9c4; }
 .pied nav ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
-.pied .note-provisoire { font-size: .88rem; color: #b9c4bb; margin-top: 1.2rem; }
+.pied .note-provisoire { font-size: .88rem; color: #d8cbb2; margin-top: 1.2rem; }
 
 /* --- Barre fixe mobile --- */
 .barre-fixe {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-  background: var(--vert); color: #fff;
+  background: var(--brun); color: #fff;
   display: flex; align-items: center; justify-content: space-between; gap: .8rem;
   padding: .7rem 1rem calc(.7rem + env(safe-area-inset-bottom));
   box-shadow: 0 -4px 18px rgba(0,0,0,.25);
@@ -224,7 +224,7 @@ form { display: grid; gap: 1rem; max-width: 560px; }
 /* --- Bandeau cookies --- */
 .bandeau-cookies {
   position: fixed; left: 1rem; right: 1rem; bottom: 4.6rem; z-index: 60;
-  background: var(--creme-2); border: 2px solid var(--vert); border-radius: var(--radius);
+  background: var(--creme-2); border: 2px solid var(--brun); border-radius: var(--radius);
   box-shadow: var(--ombre); padding: 1rem 1.2rem; display: none;
 }
 .bandeau-cookies.visible { display: block; }
@@ -232,14 +232,14 @@ form { display: grid; gap: 1rem; max-width: 560px; }
 .bandeau-cookies .actions { display: flex; gap: .6rem; flex-wrap: wrap; }
 .bouton-petit {
   padding: .5rem .9rem; border-radius: 999px; font-weight: 700; cursor: pointer;
-  border: 2px solid var(--vert); background: var(--vert); color: #fff; font-size: .95rem;
+  border: 2px solid var(--brun); background: var(--brun); color: #fff; font-size: .95rem;
 }
-.bouton-petit.fantome { background: transparent; color: var(--vert); }
+.bouton-petit.fantome { background: transparent; color: var(--brun); }
 
 /* --- Motif décoratif --- */
 .motif {
   height: 10px; border-radius: 999px;
-  background: repeating-linear-gradient(90deg, var(--terracotta) 0 26px, var(--bois) 26px 30px, var(--vert) 30px 56px, transparent 56px 60px);
+  background: repeating-linear-gradient(90deg, var(--terracotta) 0 26px, var(--bois) 26px 30px, var(--brun) 30px 56px, transparent 56px 60px);
   opacity: .7; margin: 2rem 0;
 }
 
@@ -263,7 +263,7 @@ form { display: grid; gap: 1rem; max-width: 560px; }
 /* --- Hero photo (accueil) --- */
 .hero-photo {
   background:
-    linear-gradient(rgba(20, 42, 29, .78), rgba(20, 42, 29, .86)),
+    linear-gradient(rgba(240, 230, 205, .82), rgba(240, 230, 205, .92)),
     url("images/la-tonnelle-terrasse-soir.jpg") center 62% / cover no-repeat;
   padding: 3rem 0 3.4rem;
 }
@@ -317,26 +317,20 @@ form { display: grid; gap: 1rem; max-width: 560px; }
   .grille.quatre { grid-template-columns: repeat(4, 1fr); }
 }
 
-/* --- Accueil en beige (retour du 20 décembre 2026 : « pas vert mais beige ») ---
-   Palette limitée à la page d'accueil : le vert profond devient un brun
-   chaud tiré du beige, le vert clair un beige clair. Le hero garde sa photo
-   mais avec un voile beige et un texte sombre pour rester lisible. */
-body.accueil {
-  --vert: #6b543a;
-  --vert-fonce: #4a3a26;
-  --vert-clair: #efe6d0;
-}
-body.accueil .hero-photo {
+/* --- Hero photo en beige (retours des 20 et 21 décembre 2026 : « pas de vert ») ---
+   Tout le site est en beige : le hero photo garde sa photo de terrasse avec
+   un voile beige et un texte sombre pour rester lisible. */
+.hero-photo {
   background:
     linear-gradient(rgba(240, 230, 205, .82), rgba(240, 230, 205, .92)),
     url("images/la-tonnelle-terrasse-soir.jpg") center 62% / cover no-repeat;
 }
-body.accueil .hero-photo h1 { color: var(--texte); text-shadow: none; }
-body.accueil .hero-photo p { color: var(--texte-doux); }
-body.accueil .hero-photo .sur-titre { color: var(--terracotta-fonce); }
-body.accueil .badges li {
+.hero-photo h1 { color: var(--texte); text-shadow: none; }
+.hero-photo p { color: var(--texte-doux); }
+.hero-photo .sur-titre { color: var(--terracotta-fonce); }
+.badges li {
   background: rgba(255, 255, 255, .55); border-color: rgba(74, 58, 38, .55);
   color: var(--texte);
 }
-body.accueil .bouton.secondaire { color: var(--texte); border-color: var(--texte); }
-body.accueil .bouton.secondaire:hover { background: rgba(74, 58, 38, .1); color: var(--texte); }
+.hero-photo .bouton.secondaire { color: var(--texte); border-color: var(--texte); }
+.hero-photo .bouton.secondaire:hover { background: rgba(74, 58, 38, .1); color: var(--texte); }
